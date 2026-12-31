@@ -1,5 +1,7 @@
 # Çocuk Bulmacası
 
+**In English:** a 2D shadow-matching puzzle for young children, made with Unity 6. Five levels, with fake shadows added as the difficulty rises.
+
 **▶ Tarayıcıda oyna:** https://mertdmrr.github.io/cocuk-bulmacasi/
 
 Unity 2D ile yapılmış, küçük çocuklar için bir gölge eşleştirme (şekil yerleştirme) oyunu. Çocuk, renkli nesneleri sürükleyip doğru gölgenin üstüne bırakır. Doğru yere oturan nesne konfeti ve alkış sesiyle kutlanır. Yanlış yere bırakılan nesne titreyip başladığı yere geri döner.
@@ -41,4 +43,4 @@ Sahne sırası (Build Settings): `AnaMenu`, `Bolum1`, `Bolum2`, `Bolum3`, `Bolum
 
 ---
 
-Hazırlayan: Mert Demir
+Hazırlayan: Mert Demir (yapay zekâ destekli: Claude, MCP for Unity)
