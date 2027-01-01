@@ -43,4 +43,4 @@ Sahne sırası (Build Settings): `AnaMenu`, `Bolum1`, `Bolum2`, `Bolum3`, `Bolum
 
 ---
 
-Hazırlayan: Mert Demir (yapay zekâ destekli: Claude, MCP for Unity)
+Hazırlayan: Mert Demir (yapay zekâ destekli)
