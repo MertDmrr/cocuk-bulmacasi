@@ -2,13 +2,14 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement; // Sahne geçişleri için şart
 
+// Yerleşen nesneleri sayar, hepsi bitince sonraki bölüme geçer
 public class BolumYoneticisi : MonoBehaviour
 {
     [Header("Bölüm Ayarları")]
     public int toplamNesneSayisi = 3; // Bu bölümde kaç tane eşleşecek nesne var?
     public float gecisBeklemeSuresi = 1.5f; // Hepsi bitince kaç saniye sonra geçsin?
 
-    private int yerlesenSayisi = 0;
+    private int yerlesenSayisi = 0; // Doğru yere oturan nesne sayısı
 
     // Her nesne doğru yere oturduğunda bu fonksiyon çağrılır
     public void NesneYerlesti()
@@ -22,6 +23,7 @@ public class BolumYoneticisi : MonoBehaviour
         }
     }
 
+    // Kısa bir beklemeden sonra sonraki sahneyi açar
     IEnumerator SonrakiBolumeGec()
     {
         // Çocuğun konfetiyi ve alkışı görmesi için kısa bir bekleme
@@ -38,11 +40,13 @@ public class BolumYoneticisi : MonoBehaviour
         }
         else
         {
-            SceneManager.LoadScene(0); 
+            SceneManager.LoadScene(0);
         }
     }
 
-    // Ana Menüdeki "Oyna" butonu için
+    // DÜĞMELER
+    // Bu kısımdaki kodlar oyna, tekrar ve ev düğmeleri için
+    // Ana menüdeki "Oyna" düğmesi
     public void OyunaBasla()
     {
         SceneManager.LoadScene(1); // 1 numaralı ilk oyun bölümünü açar
